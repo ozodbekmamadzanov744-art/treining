@@ -8,6 +8,8 @@ public class day_hello {
         System.out.println("Какое сейчас время: ");
         int currentTime = sc.nextInt();
 
+        String str;
+
         if (currentTime >= 7 && currentTime <= 11){
             System.out.println("Доброе утро ");
         }else if (currentTime >= 11 && currentTime <= 15){
